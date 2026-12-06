@@ -22,6 +22,7 @@
 
 - [任务 06：SPI Flash 芯片识别](tasks/06-25q64/)
 - [任务 07：SPI Flash 状态寄存器读取与写使能验证](tasks/07-25q64-status-register-write-enable/)
+- [任务 08：25Q64 连续读取与跨页写入](https://stm32.wz.io/tasks/08-25q64-continuous-read-write/)
 
 
 ## 后续学习

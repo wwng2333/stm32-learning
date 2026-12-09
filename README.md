@@ -18,18 +18,20 @@
 - [任务 04：EEPROM 单字节读写](https://stm32.wz.io/tasks/04-eeprom/)
 - [任务 05：EEPROM 多字节读写与页边界处理](https://stm32.wz.io/tasks/05-eeprom-multi-byte)
 
-## 第二阶段：SPI 与 25Q64
+## 第三阶段：SPI 与 25Q64
 
 - [任务 06：SPI Flash 芯片识别](tasks/06-25q64/)
 - [任务 07：SPI Flash 状态寄存器读取与写使能验证](tasks/07-25q64-status-register-write-enable/)
 - [任务 08：25Q64 连续读取与跨页写入](https://stm32.wz.io/tasks/08-25q64-continuous-read-write/)
 
+## 第四阶段：ADC 数据采集
+
+- [任务 09：STM32G030F6P6 ADC 内部参考电压与结温测量](https://stm32.wz.io/tasks/09-adc-vrefint-temperature/)
 
 ## 后续学习
 
 - GPIO 与外部中断
 - 定时器与 PWM
-- ADC 数据采集
 - DMA 数据传输
 
 ---

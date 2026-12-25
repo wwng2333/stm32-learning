@@ -28,10 +28,14 @@
 
 - [任务 09：STM32G030F6P6 ADC 内部参考电压与结温测量](https://stm32.wz.io/tasks/09-adc-vrefint-temperature/)
 
+## 第五阶段：定时器与中断
+
+- [任务 10：STM32G030F6P6 定时器中断、累加校验与串口打印](https://stm32.wz.io/tasks/10-tim3-interrupt-uart/)
+
 ## 后续学习
 
 - GPIO 与外部中断
-- 定时器与 PWM
+- PWM 输出
 - DMA 数据传输
 
 ---
